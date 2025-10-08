@@ -1,0 +1,16 @@
+INVOICE – NeuroBrand AI
+
+Invoice No: [AUTO-GENERATED]
+Date: [DATE]
+
+Bill To:
+[Client Name]
+[Client Email]
+
+Description: [e.g., Branding Starter Package]
+Amount: $[Amount]
+Payment Method: [M-Pesa / Bank / Stripe / PayPal]
+
+Due Date: [DATE]
+
+Thank you for your business!
